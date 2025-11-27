@@ -88,3 +88,4 @@ We build a **Host Communication Graph** where:
 *   `Graph-LLM-model.py`: Graph construction, GAT training, Evaluation, XAI extraction.
 *   `explain_flows.py`: Standalone script for LLM generation.
 *   `suspicious_flows.json`: Intermediate file passing threat data to the LLM.
+#  Graph-LLM-IDS
