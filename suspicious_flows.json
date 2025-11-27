@@ -1,67 +1,67 @@
 [
     {
         "source_ip": "172.16.0.1",
-        "source_port": 37266,
+        "source_port": 65495,
         "dest_ip": "192.168.10.50",
         "dest_port": 80,
         "protocol": 6,
-        "duration": 85186020.0,
-        "fwd_pkts": 9,
-        "bwd_pkts": 5,
+        "duration": 4055754.0,
+        "fwd_pkts": 4,
+        "bwd_pkts": 0,
         "label": 1,
-        "attention_score": 0.019814860075712204,
-        "description": "Flow from 172.16.0.1:37266.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=85186020.0, FwdPkts=9.0, BwdPkts=5.0. Label=1."
+        "attention_score": 0.019678272306919098,
+        "description": "Flow from 172.16.0.1:65495.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=4055754.0, FwdPkts=4.0, BwdPkts=0.0. Label=1."
     },
     {
         "source_ip": "172.16.0.1",
-        "source_port": 43520,
+        "source_port": 64915,
         "dest_ip": "192.168.10.50",
-        "dest_port": 3551,
+        "dest_port": 5999,
         "protocol": 6,
-        "duration": 19.0,
+        "duration": 43.0,
         "fwd_pkts": 1,
         "bwd_pkts": 1,
         "label": 1,
-        "attention_score": 0.019814860075712204,
-        "description": "Flow from 172.16.0.1:43520.0 to 192.168.10.50:3551.0 Protocol=6.0, Duration=19.0, FwdPkts=1.0, BwdPkts=1.0. Label=1."
+        "attention_score": 0.019678272306919098,
+        "description": "Flow from 172.16.0.1:64915.0 to 192.168.10.50:5999.0 Protocol=6.0, Duration=43.0, FwdPkts=1.0, BwdPkts=1.0. Label=1."
     },
     {
         "source_ip": "172.16.0.1",
-        "source_port": 40060,
+        "source_port": 19109,
         "dest_ip": "192.168.10.50",
         "dest_port": 80,
         "protocol": 6,
-        "duration": 10676389.0,
+        "duration": 6562833.0,
         "fwd_pkts": 5,
-        "bwd_pkts": 4,
+        "bwd_pkts": 0,
         "label": 1,
-        "attention_score": 0.019814860075712204,
-        "description": "Flow from 172.16.0.1:40060.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=10676389.0, FwdPkts=5.0, BwdPkts=4.0. Label=1."
+        "attention_score": 0.019678272306919098,
+        "description": "Flow from 172.16.0.1:19109.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=6562833.0, FwdPkts=5.0, BwdPkts=0.0. Label=1."
     },
     {
         "source_ip": "172.16.0.1",
-        "source_port": 57689,
-        "dest_ip": "192.168.10.50",
-        "dest_port": 9,
-        "protocol": 6,
-        "duration": 48.0,
-        "fwd_pkts": 1,
-        "bwd_pkts": 1,
-        "label": 1,
-        "attention_score": 0.019814860075712204,
-        "description": "Flow from 172.16.0.1:57689.0 to 192.168.10.50:9.0 Protocol=6.0, Duration=48.0, FwdPkts=1.0, BwdPkts=1.0. Label=1."
-    },
-    {
-        "source_ip": "172.16.0.1",
-        "source_port": 58032,
+        "source_port": 37572,
         "dest_ip": "192.168.10.50",
         "dest_port": 80,
         "protocol": 6,
-        "duration": 3.0,
+        "duration": 3268152.0,
         "fwd_pkts": 2,
         "bwd_pkts": 0,
         "label": 1,
-        "attention_score": 0.019814860075712204,
-        "description": "Flow from 172.16.0.1:58032.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=3.0, FwdPkts=2.0, BwdPkts=0.0. Label=1."
+        "attention_score": 0.019678272306919098,
+        "description": "Flow from 172.16.0.1:37572.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=3268152.0, FwdPkts=2.0, BwdPkts=0.0. Label=1."
+    },
+    {
+        "source_ip": "172.16.0.1",
+        "source_port": 50671,
+        "dest_ip": "192.168.10.50",
+        "dest_port": 80,
+        "protocol": 6,
+        "duration": 897251.0,
+        "fwd_pkts": 4,
+        "bwd_pkts": 0,
+        "label": 1,
+        "attention_score": 0.019678272306919098,
+        "description": "Flow from 172.16.0.1:50671.0 to 192.168.10.50:80.0 Protocol=6.0, Duration=897251.0, FwdPkts=4.0, BwdPkts=0.0. Label=1."
     }
 ]

@@ -495,6 +495,11 @@ def train_model(data, device, unique_ips, df):
     else:
         print("No attacks found in test set sample to explain.")
         
+    # Save Model Weights
+    print("\n--- Saving Model Weights ---")
+    torch.save(model.state_dict(), 'gat_ids_model.pth')
+    print("Saved trained model weights to gat_ids_model.pth")
+        
     return model
 
 
